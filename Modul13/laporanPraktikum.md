@@ -50,15 +50,15 @@ Implementasi materi Modul 13 menggunakan beberapa file, yaitu:
 
 #### 1. multilist.h
 
-multilist.h dan circularlist.h: Berisi deklarasi struktur data, tipe data, dan fungsi-fungsi yang dibutuhkan.
+Berisi deklarasi struktur data, tipe data, dan fungsi-fungsi yang dibutuhkan.
 
 #### 2. multilist.cpp
 
-multilist.cpp dan circularlist.cpp: Berisi implementasi fungsi untuk mengelola data pada masing-masing linked list.
+Berisi implementasi fungsi untuk mengelola data pada masing-masing linked list.
 
 #### 3. main.cpp
 
-main.cpp: Digunakan untuk menjalankan program dan mencoba fungsi-fungsi yang sudah dibuat.
+Digunakan untuk menjalankan program dan mencoba fungsi-fungsi yang sudah dibuat.
 
 ## Guided
 
