@@ -4,7 +4,7 @@
 
 ## Dasar Teori
 
-Modul 13
+Modul 13 membahas tentang Multi Linked List dan Circular Linked List. Pada materi Multi Linked List, dipelajari struktur data yang menghubungkan beberapa list dalam bentuk list induk (parent) dan list anak (child). Materi ini juga membahas pengalokasian memori, pencarian elemen (findElm), serta operasi penambahan dan penghapusan data pada list induk maupun list anak.fix
 
 
 ### A. Pengertian Multi Linked List<br/>
