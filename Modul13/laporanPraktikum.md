@@ -1,4 +1,4 @@
-# <h1 align="center">Laporan Praktikum Modul 10 - TREE (BAGIAN PERTAMA)</h1>
+# <h1 align="center">Laporan Praktikum Modul 13 - MULTI LINKED LIST</h1>
 
 <p align="center">Nur Fitri Rachmadilla Dewanti - 109082500057</p>
 
